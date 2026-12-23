@@ -1,0 +1,6 @@
+{
+  "name": "UPSC ઇતિહાસ — 100 Visual Notes",
+  "description": "UPSC Prelims અને Mains માટે ઇતિહાસના 100 પ્રીમિયમ ગુજરાતી વિઝ્યુઅલ નોટ્સ, ઇન્ટરેક્ટિવ 3D ઐતિહાસિક મ્યુઝિયમ અને હાઇ-રિઝોલ્યુશન PNG પોસ્ટર જનરેટર.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
